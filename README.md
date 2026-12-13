@@ -17,7 +17,6 @@ We didn't just wrap the website; we heavily improved it:
     *   Auto-scroll (like in modern browsers).
 *   **Mass Actions:** Buttons for "Randomize All" and "Replace ALL" models.
 *   **Sound Toggle:** Mute the UI sounds if they get annoying.
-*   **Fixed Customization:** The Character Customization tab now works flawlessly without CSS glitches.
 
 ## 🚀 How to Use
 1. Download the latest `.exe` from the **Releases** tab.

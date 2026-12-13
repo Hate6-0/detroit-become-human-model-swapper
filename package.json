@@ -1,0 +1,16 @@
+{
+  "name": "detroit-model-swapper",
+  "version": "1.0.0",
+  "description": "Offline Detroit Model Swapper",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-packager . \"Detroit Model Swapper\" --platform=win32 --arch=x64 --out=dist --overwrite",
+    "build-builder": "electron-builder --win portable"
+  },
+  "devDependencies": {
+    "@electron/packager": "^18.0.0",
+    "electron": "^29.4.6",
+    "electron-builder": "^24.13.3"
+  }
+}
